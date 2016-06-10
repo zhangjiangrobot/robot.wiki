@@ -1,3 +1,5 @@
+#Raspberry Pi
+
 * A Raspberry Pi, Model B 2. There are three other Raspberry Pi models, the
 B+, the B, and the A. These are models with less processing power and
 different hardware configurations. In this book, we'll focus on the Raspberry
@@ -11,3 +13,8 @@ the Raspberry Pi B+ and A versions, perhaps with some additional hardware.
 * An Internet connection for the board — for the initial configuration steps,
 you'll need a LAN cable and wired LAN connection.
 * A wireless LAN device.
+
+#basic parts of biped platform
+[SainSmart 17DOF Biped Black Educational Robot Kit with Servo Bracket Ball Bearing for Hobbyists, Robot Competition, Kids](http://www.amazon.com/gp/product/B00DR7GA4I/ref=oh_aui_detailpage_
+o04_s00?ie=UTF8&psc=1)
+
