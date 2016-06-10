@@ -19,9 +19,9 @@ you'll need a LAN cable and wired LAN connection.
 o04_s00?ie=UTF8&psc=1)
 
 *servo motors:  10 HS-645MG
-*metal servo horns (optional)
+*metal servo horns Note: optional
 *servo controller : [Pololu item number 1354](https://www.pololu.com/product/1354)
-*USB sonar sensor (USB-ProxSonar-EZ sensor)
+*USB sonar sensor Note: USB-ProxSonar-EZ sensor
 *digital compass  HMC5883L 3-Axis Digital Compass chip, GY-271 HMC5883L Triple Axis Compass
 Magnetometer Sensor Module
 *USB camera  or RaspiCam
