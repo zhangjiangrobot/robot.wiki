@@ -25,3 +25,6 @@ o04_s00?ie=UTF8&psc=1)
 * digital compass  HMC5883L 3-Axis Digital Compass chip, GY-271 HMC5883L Triple Axis Compass
 Magnetometer Sensor Module
 * USB camera  or RaspiCam
+
+
+Reference Book: [Raspberry Pi Robotics Essentials](http://www.allitebooks.com/raspberry-pi-robotics-essentials/)
